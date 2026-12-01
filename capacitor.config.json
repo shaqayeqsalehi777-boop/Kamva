@@ -1,0 +1,8 @@
+{
+  "appId": "com.kamva.ehsas",
+  "appName": "Nutring",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
